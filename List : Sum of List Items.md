@@ -1,5 +1,5 @@
 # 1. List Operations in Python: Sum of List Items
-## NAME: S.YOGAVRSHINI
+## NAME: S.YOGAVARSHINI
 ## REF NO: 26017818
 
 ## 🎯 Aim
